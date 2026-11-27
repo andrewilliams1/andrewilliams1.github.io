@@ -120,6 +120,24 @@ work:
 
 projects:
   # Newest first. `resume: false` shows a project on the site only.
+  - name: Fantasy Sports Analysis Pipeline
+    context: Personal project (2026)
+    tags: [Python, Claude API, Docker, Discord API]
+    bullets:
+      - Built a pipeline that pulls about 20 fantasy football and Fantasy Premier League data sources and posts lineup, waiver, and transfer advice to Discord before each deadline.
+      - Kept all analysis in deterministic Python and used the Claude API only for the write-up, with a validator that blocks any number the analysis didn't produce.
+      - Added per-source retries and caching, so a failed source is labeled stale instead of guessed.
+      - Built a calendar-driven scheduler and a Discord bot for follow-up questions.
+
+  - name: Self-Hosted Home Platform
+    context: Personal project (2025-2026)
+    tags: [Docker, Python, Unraid, ZFS, GitHub]
+    bullets:
+      - Built and maintain a home server running about 30 containerized services and a dozen Python automations.
+      - Kept each project in a private GitHub repository with gitleaks secret scanning and a rebuild-from-scratch guide.
+      - Built a health check that monitors containers, network connectivity, and services every 10 minutes and alerts Discord on failures and recoveries.
+      - Automated encrypted backups from ZFS snapshots, with offline copies of app data, secrets, and photos.
+
   - name: Personal Website
     context: Personal project (2026)
     url: https://github.com/andrewilliams1/andrewilliams1.github.io
